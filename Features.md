@@ -2,7 +2,7 @@
 
 > NOTE: this info is still being updated.
 
-### Quickly create your backend
+### Quickly create model
 
  - Create your backend scaffolding with a couple commands
 
