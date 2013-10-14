@@ -26,6 +26,10 @@ Agree to the contributor agreement
 
 Do we want to follow the general process outlined in https://github.com/joyent/node/wiki/Contributing-for-Dummies? 
 
+### Testing
+
+TBD.
+
 ## Roadmap
 
 TBD.
