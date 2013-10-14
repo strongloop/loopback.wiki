@@ -73,7 +73,7 @@ MyProduct.find({
  - Integrate with your existing database or data services
  - LoopBack supports MySQL, MongoDB, Oracle, and many other databases
 
-### Easily Explore your REST API
+### Explore your REST API
 
  - Explore and test your LoopBack REST API
  - Inspect your data, add test data, view all available APIs
