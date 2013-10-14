@@ -25,14 +25,14 @@ app.model(MyProduct);
 
 MyProduct.create({
   name: 'Pencil',
-  pricce: 0.99
+  price: 0.99
 });
 ```
 ```js
 // browser
 MyProduct.create({
   name: 'Pencil',
-  pricce: 0.99
+  price: 0.99
 });
 ```
 ```objective-c
