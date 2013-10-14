@@ -20,6 +20,8 @@ Where to discuss large changes prior to coding?  Node Republic?
 
 JavaScript code style.  For clients, Java, C# code style?
 
+Agree to the contributor agreement
+
 ### General process 
 
 Do we want to follow the general process outlined in https://github.com/joyent/node/wiki/Contributing-for-Dummies? 
