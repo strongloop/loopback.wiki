@@ -2,9 +2,9 @@
 
 > NOTE: this info is still being updated.
 
-### Scaffolding
+### Quickly create your backend
 
- - Create your backend with a couple commands
+ - Create your backend scaffolding with a couple commands
 
 [See the docs for more information](http://docs.strongloop.com/loopback/#command-line-tool)
 
@@ -13,7 +13,7 @@ slc lb project my-backend
 slc lb model product
 ```
 
-### Data Storage
+### Persist Data
 
  - Persist data from your mobile app to LoopBack
  - Works with existing data and several databases
@@ -68,17 +68,17 @@ MyProduct.find({
 });
 ```
 
-### Existing Data
+### Integrate Existing Data
  
  - Integrate with your existing database or data services
  - LoopBack supports MySQL, MongoDB, Oracle, and many other databases
 
-### API Explorer
+### Easily Explore your REST API
 
  - Explore and test your LoopBack REST API
  - Inspect your data, add test data, view all available APIs
 
-### User Management
+### Manage Users
 
  - Full registration flow, password reset, email verification
  - Integrate with your existing identity systems
@@ -98,7 +98,7 @@ User.create({
 }];
 ```
 
-### Push Notifications
+### Manage Push Notifications
 
  - Schedule and Send Push notifications from clients and servers
 
