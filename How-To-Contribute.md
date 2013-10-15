@@ -1,18 +1,6 @@
 > **NOTE**: This is under development and is not yet official.  Please wait before reading or commenting.
 
-This is a brief guide for contributing to LoopBack projects, including:
-* https://github.com/strongloop/loopback
-* https://github.com/strongloop/loopback-datasource-juggler
-* https://github.com/strongloop/loopback-workspace
-* https://github.com/strongloop/loopback-connector-mongodb
-* https://github.com/strongloop/loopback-connector-rest
-* https://github.com/strongloop/loopback-oracle-installer
-* https://github.com/strongloop/loopback-connector-oracle
-* https://github.com/strongloop/loopback-clients
-* https://github.com/strongloop/strong-remoting-android
-* https://github.com/strongloop/loopback-android-getting-started
-
-_Others???_
+This is a brief guide for contributing to LoopBack projects.
 
 ## Participation guidelines
 
