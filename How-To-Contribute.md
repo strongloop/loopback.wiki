@@ -16,11 +16,11 @@ _Others???_
 
 ## Participation guidelines
 
-Where to discuss large changes prior to coding?  Node Republic?
+1. Agree to the contributor agreement.
+1. Discuss large changes prior to coding?  _Where? Node Republic?_
+1. Follow our JavaScript code style.  For clients, Java, C# code style?
 
-JavaScript code style.  For clients, Java, C# code style?
-
-Agree to the contributor agreement
+TBD - Add style guide.
 
 ### General process 
 
