@@ -16,10 +16,10 @@ Do we want to follow the general process outlined in https://github.com/joyent/n
 
 ### How to report a bug
 
- * Search existing issues.  It's possible someone has already
+ * Search [existing issues](https://github.com/strongloop/loopback/issues).  It's possible someone has already
    reported the same problem.
  * Make sure you have a [GitHub account](https://github.com/signup/free)
- * Create a new issue for the bug:
+ * Create a [new issue](https://github.com/strongloop/loopback/issues) for the bug:
    * Clearly describe the issue including steps to reproduce.
    * Make sure you fill in the earliest version that you know has the issue.
 
@@ -27,7 +27,7 @@ Do we want to follow the general process outlined in https://github.com/joyent/n
 
 Follow the [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html).
 
- 1. Create a github issue for large changes and discuss the change there before
+ 1. Create a GitHub issue for large changes and discuss the change there before
     coding. You can skip this step and submit the pull request for minor
     changes.
  1. Fork the repository on GitHub.
