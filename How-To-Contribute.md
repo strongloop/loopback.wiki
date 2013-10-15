@@ -1,4 +1,4 @@
-<div style="border: 1px solid red;">NOTE: This is under development and is not yet official.  Please wait before reading or commenting.</div>
+> **NOTE**: This is under development and is not yet official.  Please wait before reading or commenting.
 
 This is a brief guide for contributing to LoopBack projects, including:
 * https://github.com/strongloop/loopback
