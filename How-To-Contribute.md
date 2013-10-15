@@ -61,10 +61,6 @@ Follow the [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html).
 
 TBD.
 
-## Roadmap
-
-TBD.
-
 ## Where to start
 
 Useful projects a new contributor can take on that aren't too difficult.
