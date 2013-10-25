@@ -1,20 +1,5 @@
 This is a brief guide for contributing to LoopBack projects.
 
-### How to contribute code
-
-1. Open an issue on GitHub to discuss your desired feature or bug.
- - **bugs** 
-  - a failing test is the easiest way to reproduce your bug and prove it is fixed
-  - patch the latest version first, then submit a separate patch to port the fix to an older version
- - **features**
-  - include tests that cover the entire feature
-  - add integration tests to the [sls-sample-app](https://github.com/strongloop/sls-sample-app)
-2. Fork and create a pull request.
-3. Request a code review. Add a specific commiter to speed up this process. (eg. `@ritch`, `@raymondfeng`).
- - If you want to contribute, but don't know where to start: try reviewing some pull requests.
-4. Make any requested changes and push to your fork.
- - make sure your changes are still based on the latest code (eg. `git rebase upstream/master`).
-
 ### How to report a bug
 
  * Search [existing issues](https://github.com/strongloop/loopback/issues).  It's possible someone has already
@@ -34,7 +19,7 @@ Follow the [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html).
  1. Fork the repository on GitHub.
  1. Create a branch for you change/feature off of the master branch.
  1. Make your change. Remember to update tests as well as code! Always
-    run all the tests to assure nothing else was accidentally broken.
+    run all the tests to assure nothing else was accidentally broken. For bugs, adding a failing test and submitting a pull request usually leads to the bug being fixed quickly. For features, include tests that cover the entire feature. For remote / client facing features, include integration tests in the [sample app](](https://github.com/strongloop/sls-sample-app).
  1. Check for unnecessary whitespace with git diff --check before committing.
  1. Make commits of logical units and push them to github.
  1. The commit messages should be descriptive and follow 
