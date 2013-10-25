@@ -45,6 +45,8 @@ Follow the [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html).
     on the implementation.  The title of the pull request should start 
     with "WIP" for "work in progress" when the pull request is not complete 
     yet.
+ 1. Request a code review. Add a specific commiter to speed up this process. (eg. `@ritch`, `@raymondfeng`).
+ 1. Make any requested changes and push to your fork. Make sure your changes are still based on the latest code (eg. `git rebase upstream/master`).
 
 ### Running Tests
 
