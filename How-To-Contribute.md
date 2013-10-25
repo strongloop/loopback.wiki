@@ -1,18 +1,19 @@
-> **NOTE**: This is under development and is not yet official.  Please wait before reading or commenting.
-
 This is a brief guide for contributing to LoopBack projects.
 
-## Participation guidelines
+### How to contribute code
 
-1. Agree to the contributor agreement.
-1. Discuss large changes prior to coding?  _Where? Node Republic?_
-1. Follow our JavaScript code style.  For clients, Java, C# code style?
-
-TBD - Add style guide.
-
-### General process 
-
-Do we want to follow the general process outlined in https://github.com/joyent/node/wiki/Contributing-for-Dummies? 
+1. Open an issue on GitHub to discuss your desired feature or bug.
+ - **bugs** 
+  - a failing test is the easiest way to reproduce your bug and prove it is fixed
+  - patch the latest version first, then submit a separate patch to port the fix to an older version
+ - **features**
+  - include tests that cover the entire feature
+  - add integration tests to the [sls-sample-app](https://github.com/strongloop/sls-sample-app)
+2. Fork and create a pull request.
+3. Request a code review. Add a specific commiter to speed up this process. (eg. `@ritch`, `@raymondfeng`).
+ - If you want to contribute, but don't know where to start: try reviewing some pull requests.
+4. Make any requested changes and push to your fork.
+ - make sure your changes are still based on the latest code (eg. `git rebase upstream/master`).
 
 ### How to report a bug
 
@@ -45,10 +46,18 @@ Follow the [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html).
     with "WIP" for "work in progress" when the pull request is not complete 
     yet.
 
-### Testing
+### Running Tests
 
-TBD.
+All LoopBack projects follow the same convention for running tests. To run a projects test suite, change to the project's directory and run:
+
+```sh
+npm test
+```
+
+If a test is failing, you should open an issue on the appropriate repositories GitHub issues page.
 
 ## Where to start
 
-Useful projects a new contributor can take on that aren't too difficult.
+If you are looking to contribute to a LoopBack project but aren't sure where to start, we recommend reviewing pull requests. You can find the open pull requests for the core LoopBack project [here](https://github.com/strongloop/loopback/pulls).
+
+We also recommend reading the source before contributing. If something is confusing, poorly documented, poorly commented, or could otherwise be improved: open a GitHub issue and link to the file and line of code with some useful description of what you would like to see or think is missing.
