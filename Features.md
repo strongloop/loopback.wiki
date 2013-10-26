@@ -1,7 +1,5 @@
 # Features of LoopBack
 
-> NOTE: this info is still being updated.
-
 ### Quickly create model
 
  - Create your backend scaffolding with a couple commands
