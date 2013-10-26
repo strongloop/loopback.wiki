@@ -1,3 +1,3 @@
 See 
-* [[Features of LoopBack]]
+* [[Features]]
 * [[How to Contribute]]
