@@ -3,11 +3,13 @@ This is a brief guide for contributing to LoopBack projects.
 ### How to report a bug
 
 Follow this basic process:
+
 1. Search [existing issues](https://github.com/strongloop/loopback/issues).  It's possible someone has already reported the same problem.
-1. Make sure you have a [GitHub account](https://github.com/signup/free)
-1. Create a [new issue](https://github.com/strongloop/loopback/issues) for the bug:
-   * Clearly describe the issue including steps to reproduce.
-   * Make sure you fill in the earliest version that you know has the issue.
+
+2. Make sure you have a [GitHub account](https://github.com/signup/free)
+
+3. Create a [new issue](https://github.com/strongloop/loopback/issues) for the bug:
+   * Clearly describe the issue including steps to reproduce. Make sure you fill in the earliest version that you know has the issue.
 
 ### Submit a pull request
 
