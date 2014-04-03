@@ -32,3 +32,12 @@ The LoopBack API server is built on top of a list of Node.js modules.
   * [strong-cli](https://github.com/strongloop/strong-cli)
 
 * Examples
+  * [loopback-example-full-stack](https://github.com/strongloop/loopback-example-full-stack)
+  * [loopback-example-office-supplies](https://github.com/strongloop/loopback-example-office-supplies)
+  * [loopback-example-todo](https://github.com/strongloop/loopback-example-todo)
+  * [loopback-example-access-control](https://github.com/strongloop/loopback-example-access-control)
+  * [loopback-example-proxy](https://github.com/strongloop/loopback-example-proxy)
+  * [strongloop-community/loopback-example-datagraph](https://github.com/strongloop-community/loopback-example-datagraph)
+  * [strongloop-community/loopback-mysql-example](https://github.com/strongloop-community/loopback-mysql-example)
+  * [strongloop-community/loopback-examples-ios](https://github.com/strongloop-community/loopback-examples-ios)
+  * [strongloop-community/loopback-example-ssl](https://github.com/strongloop-community/loopback-example-ssl)
