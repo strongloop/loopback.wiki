@@ -1,4 +1,24 @@
-This is a brief guide for contributing to LoopBack projects.
+Thank you for your interest in contributing to an open source project
+administered by StrongLoop.
+
+You can contribute in a number of ways:
+
+  * Report a bug.   
+
+  * After reporting a bug, go one step further and fix it.
+
+  * Ensure that your effort is aligned with the project's roadmap by
+    talking to the maintainers, especially if you are going to spend a
+    lot of time on it.
+
+  * Adhere to code style outlined in the [Google C++ Style Guide][] and
+    [Google Javascript Style Guide][].
+
+  * [Sign your patches](#signing-patches) to indicate that your are
+    making your contribution available under the terms of the
+    [Contributor License Agreement](#contributor-license-agreement).
+
+  * Submit a pull request through Github.
 
 ### How to report a bug
 
