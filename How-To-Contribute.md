@@ -5,20 +5,15 @@ You can contribute in a number of ways:
 
   * [Report a bug](#how-to-report-a-bug).   Reporting it first will ensure that it is in fact an issue,
      and there is not already a fix in the works.
-
   * After reporting a bug, go one step further and fix it.
-
   * Ensure that your effort is aligned with the project's roadmap by
     talking to the maintainers, especially if you are going to spend a
     lot of time on it.
-
   * Adhere to code style outlined in the [Google C++ Style Guide][] and
     [Google Javascript Style Guide][].
-
   * [Sign your patches](#signing-patches) to indicate that your are
     making your contribution available under the terms of the
     [Contributor License Agreement](#contributor-license-agreement).
-
   * Submit a pull request through Github.
 
 ### How to report a bug
