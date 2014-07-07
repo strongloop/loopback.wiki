@@ -1,11 +1,14 @@
 Thank you for your interest in contributing to an open source project
 administered by StrongLoop.
 
+## How to contribute
+
 You can contribute in a number of ways:
 
   * [Report a bug](#how-to-report-a-bug).   Reporting it first will ensure that it is in fact an issue,
      and there is not already a fix in the works.
   * After reporting a bug, go one step further and fix it.
+  * Run tests _Do we want to suggest external people do this_?
   * Ensure that your effort is aligned with the project's roadmap by
     talking to the maintainers, especially if you are going to spend a
     lot of time on it.
@@ -16,7 +19,7 @@ You can contribute in a number of ways:
     [Contributor License Agreement](#contributor-license-agreement).
   * Submit a pull request through Github.
 
-### How to report a bug
+### Reporting a bug
 
 Follow this basic process:
 
@@ -48,7 +51,7 @@ Follow the [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html).
  1. Request a code review. Add a specific commiter to speed up this process. (eg. `@ritch`, `@raymondfeng`).
  1. Make any requested changes and push to your fork. Make sure your changes are still based on the latest code (eg. `git rebase upstream/master`).
 
-### Running Tests
+## Running Tests
 
 All LoopBack projects follow the same convention for running tests. To run a projects test suite, change to the project's directory and run:
 
@@ -60,9 +63,9 @@ If a test is failing, you should open an issue on the appropriate repositories G
 
 ## Where to start
 
-If you are looking to contribute to a LoopBack project but aren't sure where to start, we recommend reviewing pull requests. You can find the open pull requests for the core LoopBack project [here](https://github.com/strongloop/loopback/pulls).
+If you are looking to contribute, but aren't sure where to start, review open pull requests for the module.  For example: [LoopBack open pull requests](https://github.com/strongloop/loopback/pulls). 
 
-We also recommend reading the source before contributing. If something is confusing, poorly documented, poorly commented, or could otherwise be improved: open a GitHub issue and link to the file and line of code with some useful description of what you would like to see or think is missing.
+Also, please read the source code before contributing. If something is confusing, poorly documented, poorly commented, or could otherwise be improved: open a GitHub issue and link to the file and line of code with a useful description of what you would like to see or think is missing.
 
 ## Signing patches 
 
