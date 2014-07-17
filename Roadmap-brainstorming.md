@@ -47,3 +47,21 @@ This issue tracks design/implementation gaps in LoopBack.
     - [ ] Configuration management
     - [ ] Dependency injection
     - [ ] Microservices with LB
+
+My ambition for a LoopBack model will be:
+
+1. A model has a list of managed properties and optional open properties
+2. A model has a list of connections to other models or services
+    - relations
+    - scopes
+    - custom methods
+3. A model can have extra metadata for persistence/transfer/remoting
+4. A model can have behaviors (methods) mixed in from connectors or custom code
+5. The model properties and connections form a model graph
+6. The model graph allows you to read/write local states (properties) and connected states (connections)
+7. The model graph allows you to navigate following connections
+8. The model graph has the ability to pick and choose what information to be selected
+    - select a list of instances 
+    - select a list of properties for a given instance
+    - select a list of connected instances or data
+    - embed the data or embed the links
