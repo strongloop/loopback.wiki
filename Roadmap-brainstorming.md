@@ -48,6 +48,10 @@ This issue tracks design/implementation gaps in LoopBack.
     - [ ] Dependency injection
     - [ ] Microservices with LB
 
+  * Security
+    - [ ] ACL for `include`
+  * Performance
+
 My ambition for a LoopBack model will be:
 
 1. A model has a list of managed properties and optional open properties
