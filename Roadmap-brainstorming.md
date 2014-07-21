@@ -50,7 +50,14 @@ This issue tracks design/implementation gaps in LoopBack.
 
   * Security
     - [ ] ACL for `include`
+
   * Performance
+
+  * Express
+    - [ ] Find out the common combination of middlewares and make them default to LoopBack apps
+    - [ ] Improve existing express middlewares
+    - [ ] Add missing middlewares such as metrics monitoring
+    - [ ] Improve stream processing
 
 My ambition for a LoopBack model will be:
 
