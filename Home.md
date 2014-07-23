@@ -1,3 +1,3 @@
 See 
-* [[Features]]
+* [Features](http://loopback.io)
 * [[How to Contribute]]
