@@ -59,6 +59,8 @@ This issue tracks design/implementation gaps in LoopBack.
     - [ ] Add missing middlewares such as metrics monitoring
     - [ ] Improve stream processing
 
+  * Swagger 3.0 spec
+
 My ambition for a LoopBack model will be:
 
 1. A model has a list of managed properties and optional open properties
