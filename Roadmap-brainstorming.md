@@ -27,6 +27,7 @@ This issue tracks design/implementation gaps in LoopBack.
 
   * ORM    
     - [ ] Polish CRUD method signatures
+    - [ ] Options for referencial integrity handling 
     - [ ] Flexible hooks for Model and remoting lifecycle
     - [ ] Relation optimization
     - [ ] Index/relation handling in automigrate/autoupdate
