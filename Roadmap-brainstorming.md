@@ -49,6 +49,11 @@ This issue tracks design/implementation gaps in LoopBack.
     - [ ] Dependency injection
     - [ ] Microservices with LB
 
+  * API gateway
+    - [ ] oAuth 2.0
+    - [ ] proxy
+    - [ ] mediations
+
   * Security
     - [ ] ACL for `include`
 
