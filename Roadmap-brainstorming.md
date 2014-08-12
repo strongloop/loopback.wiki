@@ -19,7 +19,8 @@ This issue tracks design/implementation gaps in LoopBack.
     - [ ] Messaging based programming model (WebSocket, IoT)
     - [ ] Streaming support?
     
-  * LDL
+  * LDL & strong-model
+    - [ ] Namespaces for model names (app defines a `User` model that extends loopback core `User`)
     - [ ] Model property metadata handling (validation, conversion, extension)
     - [ ] Query filter normalization/validation
     - [ ] Unify method metadata with property definitions
