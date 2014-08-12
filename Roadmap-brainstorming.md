@@ -20,7 +20,7 @@ This issue tracks design/implementation gaps in LoopBack.
     - [ ] Streaming support?
     
   * LDL & strong-model
-    - [ ] Namespaces for model names (app defines a `User` model that extends loopback core `User`)
+    - [ ] Namespaces for model names (app defines a `User` model that extends loopback core `User`) - see #397
     - [ ] Model property metadata handling (validation, conversion, extension)
     - [ ] Query filter normalization/validation
     - [ ] Unify method metadata with property definitions
