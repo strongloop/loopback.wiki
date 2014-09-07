@@ -1,5 +1,7 @@
 _I've been through a lot of documentation and examples, but there are issues where the examples don't go far enough, or are based on the 1.x version of loopback and are out of date, so I'm hoping this is a good place to share best practices and common use cases when using the latest version of loopback._
 
+_UPDATE 9/7/14: I'm giving up :( This project has interesting parts, but it feels very immature and poorly documented. I'm sure that I'm partly to blame for my wasted 2 weeks messing with it, but my progress has been very slow getting these rather simple features setup, and I don't have time to read and understand the source code each time I keep getting stuck. Maybe someone else can pickup the torch and move this forward?_
+
 # Use Case: A Todo App #
 
 Users basically need to be able to login, create-edit-delete-list their own todo items (only when authenticated), and then logout.
