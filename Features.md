@@ -1,5 +1,7 @@
 # Features of LoopBack
 
+**NOTE**: This needs to be updated.
+
 ### Quickly create model
 
  - Create your backend scaffolding with a couple commands
@@ -7,8 +9,8 @@
 [See the docs for more information](http://docs.strongloop.com/loopback/#command-line-tool)
 
 ```sh
-slc lb project my-backend
-slc lb model product
+slc loopback project my-backend
+slc loopback model product
 ```
 
 ### Persist Data
