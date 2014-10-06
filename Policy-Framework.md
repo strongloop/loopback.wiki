@@ -35,6 +35,7 @@ Before we further explore the details, let’s visit a typical LoopBack request 
 
 At runtime, each LoopBack application will have a few layers that handle incoming requests. Depending on where the request is originated, it may start at different layers. For example, a REST api call will hit the transport layer first while a server side Node.js api call will begin its trip directly from the model. The following diagram illustrates the layers that are responsible for fulfilling or processing api requests.  
 
+[[/images/loopback-pipeline.png]]
 
 There are typically four layers involved:
 
