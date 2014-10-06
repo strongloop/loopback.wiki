@@ -95,8 +95,8 @@ function(ctx, next) {
 
 Analogy to rule engine terms
 
-| Policy Rule | Engine (such as nools) |
-|-------------|------------------------|
+| Policy      | Rule Engine (such as nools) |
+|-------------|-----------------------------|
 | Criteria - decides when the policy should be enforced | Rule - A collection of constraints that must be satisfied for in order for an action to occur. |
 | Logic - the code to be executed when the criteria has been met | action - The code that will execute when a all of a rule's constraints have been satisfied. |
 | Context - an object that the policy is being evaluated against to consume/produce data | fact - An object/item inserted into a session that the rule's constraints match against. |
