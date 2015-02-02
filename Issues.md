@@ -8,7 +8,7 @@ This is a formal guide on what to do when you run into an issue.
 
 ####2. Report the issue using an appropriate channel
 
-As we officially support multiple channels for specific purposes, please choose the most appropriate channel for your issue. If your issue falls into multiple categories, please choose the SINGLE most appropriate channel to report the issue to. 
+As we officially support multiple channels for specific purposes, please choose the SINGLE most appropriate channel to report your issue to.
 
 #####Questions
 
