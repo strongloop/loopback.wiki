@@ -20,11 +20,11 @@ As we officially support multiple channels for specific purposes, please choose 
 
 - https://github.com/strongloop/loopback/issues
 
-These are the only channels we officially support, any unlisted channels (such as IRC) are *NOT* supported.
-
 #####Bug reports
 
 - https://github.com/strongloop/loopback/issues
+
+These are the only channels we officially support, any unlisted channels (such as IRC) are *NOT* supported.
 
 ###3. Wait for a response
 
