@@ -1,4 +1,4 @@
-This is a formal guide on what to do when you run into an issue.
+This is a formal guide on what to do when you run into issues.
 
 ####1. Determine the issue type
 
