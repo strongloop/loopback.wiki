@@ -4,7 +4,7 @@ This is a formal guide on what to do when you run into an issue.
 
 - Question
 - Feature request
-- Bug
+- Bug report
 
 ####2. Report the issue using an appropriate channel
 
