@@ -10,6 +10,8 @@ This is a formal guide on what to do when you run into an issue.
 
 As we officially support multiple channels for specific purposes, please choose the SINGLE most appropriate channel to report your issue to.
 
+---
+
 #####Questions
 
 - [Google Groups](https://groups.google.com/forum/#!forum/loopbackjs)
@@ -23,6 +25,8 @@ As we officially support multiple channels for specific purposes, please choose 
 #####Bug reports
 
 - https://github.com/strongloop/loopback/issues
+
+---
 
 These are the only channels we officially support, any unlisted channels (such as IRC) are *NOT* supported.
 
