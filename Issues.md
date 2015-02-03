@@ -24,6 +24,8 @@ As we officially support multiple channels for specific purposes, please choose 
 
 - https://github.com/strongloop/loopback/issues
 
+For feature requests related to specific LoopBack dependencies (ie. `loopback-connector-mysql`), please create an issue in the repository itself (ie. https://github.com/strongloop/loopback-connector-mysql/issues).
+
 #####Bug reports
 
 If possible, please submit a pull request to http://github.com/strongloop/loopback-sandbox with the steps-to-reproduce (STR) the issue in the message. We want to leverage community support in reproducing issues, meaning we will prioritize issues that include STRs.
@@ -31,7 +33,9 @@ If possible, please submit a pull request to http://github.com/strongloop/loopba
 - https://github.com/strongloop/loopback/issues - Create an issue and link to the loopback-sandbox PR
 - https://github.com/strongloop/loopback-sandbox - Submit a PR with the STR for the issue
 
-> We also support links to external GitHub repos (ie. a repository under your own account) for STRs. In this case, just create an issue and link to your repo instead. 
+> We also support links to external GitHub repos (ie. a repository under your own account) for STRs. In this case, just create an issue and link to your repo instead.
+
+For bug reports related to specific LoopBack dependencies (ie. `loopback-connector-mongodb`), please create an issue in the repository itself (ie. https://github.com/strongloop/loopback-connector-mongodb/issues).
 
 ---
 
