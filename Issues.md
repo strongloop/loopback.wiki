@@ -34,12 +34,13 @@ For feature/enhancement requests related to specific LoopBack dependencies (ie. 
 
 #####Bug report
 
-If possible, please submit a pull request to http://github.com/strongloop/loopback-sandbox with the steps-to-reproduce (STR) the issue in the message. We want to leverage community support in reproducing issues, meaning we will prioritize issues that include STRs.
+1. Fork [loopback-sandbox](https://github.com/strongloop/loopback-sandbox)
+2. Add the code required to reproduce your issue in the forked repository
+3. Create an issue in the appropriate repository (ie. https://github.com/strongloop/loopback/issues) with the STR in the issue description **AND** a link to the forked repository.
 
-- https://github.com/strongloop/loopback/issues - Create an issue and link to the `loopback-sandbox` PR
-- https://github.com/strongloop/loopback-sandbox - Submit a PR with the STR for the issue
+We recommend forking with STR in order to leverage community support in reproducing issues. By doing this, we focus on fixing and responding to the actual issues.
 
-> We also support links to external GitHub repos (ie. a repository under your own account) for STRs. In this case, just create an issue and link to your repo instead.
+> We give priority to issues that follow the above process (ie. has a forked repository for us to clone and clear STR.
 
 For bug reports related to specific LoopBack dependencies (ie. `loopback-connector-mongodb`), please create an issue in the repository itself (ie. https://github.com/strongloop/loopback-connector-mongodb/issues).
 
