@@ -12,7 +12,7 @@ This is a formal guide on what to do when you run into issues while using LoopBa
 
 ####2. Report the issue using an appropriate channel
 
-We officially support multiple channels for specific purposes. Please choose the *SINGLE* most appropriate channel to report your issue to.
+We officially support multiple channels for specific purposes. Please choose the **SINGLE** most appropriate channel to report your issue to.
 
 ---
 
@@ -43,7 +43,7 @@ For bug reports related to specific LoopBack dependencies (ie. `loopback-connect
 
 ---
 
-These are the only channels we officially support, any unlisted channels (such as IRC) are *NOT* supported.
+These are the only channels we officially support, any unlisted channels (such as IRC) are **NOT** supported.
 
 ####3. Wait for a response
 
