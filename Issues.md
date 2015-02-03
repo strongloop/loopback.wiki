@@ -56,4 +56,4 @@ We actively monitor the officially supported channels and generally respond as s
 
 > If your issue turns out to be a question, you will be asked to post on the Google Group mailing list instead. We will then tag the issue with the `question` label and close it immediately.
 
-We also encourage community participation with regards to resolving issues. If you know the answers to any issues you encounter, feel free to chime in and help each other out. We will also try our best to help out users who are actively helping out other users.
+We also encourage community participation with regards to resolving issues. If you know the answer to any issues you encounter, please chime in and help each other out. We will also try our best to help out users who are actively helping out other users.
