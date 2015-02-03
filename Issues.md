@@ -34,7 +34,7 @@ For feature/enhancement requests related to specific LoopBack dependencies (ie. 
 
 1. Fork [loopback-sandbox](https://github.com/strongloop/loopback-sandbox)
 2. Add the code required to reproduce your issue in the forked repository
-3. Create an issue in the appropriate repository (ie. https://github.com/strongloop/loopback/issues) with the STR in the issue description **AND** a link to the forked repository.
+3. Create an issue in the appropriate repository with the STR in the issue description **AND** a link to the forked repository
 
 We recommend forking with STR in order to leverage community support in reproducing issues. By doing this, we focus on fixing and responding to the actual issues.
 
