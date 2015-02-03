@@ -1,3 +1,3 @@
-* [Features](http://loopback.io)
-* [[How to Contribute]]
+- [[Contributing]]
+- [Features](http://loopback.io)
 - [[Issues]]
