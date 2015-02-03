@@ -52,6 +52,6 @@ For bug reports related to specific LoopBack dependencies (ie. `loopback-connect
 
 ####3. Wait for a response
 
-We actively monitor the officially supported channels and generally respond as soon as possible.
+We actively monitor the officially supported channels and generally respond as soon as possible. If you haven't received a response from us within two days, please remind us on [Google Groups](https://groups.google.com/forum/#!forum/loopbackjs) or ping us on [Gitter](https://gitter.im/strongloop/loopback). We also encourage community participation all of our discussions. If you know the answers to any issues, feel free to chime in and help each other out.
 
 > If your issue turns out to be a question, you will be asked to post on the Google Group mailing list instead. We will then tag the issue with the `question` label and close it immediately.
