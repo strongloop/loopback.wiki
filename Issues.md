@@ -44,3 +44,5 @@ These are the only channels we officially support, any unlisted channels (such a
 ####3. Wait for a response
 
 We actively monitor the officially supported channels and generally respond as soon as possible.
+
+> If your issue turns out to be a question, you will be asked to post on the Google Group mailing list. We will then tag the issue with the `question` label and close it immediately.
