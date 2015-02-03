@@ -40,7 +40,7 @@ For feature/enhancement requests related to specific LoopBack dependencies (ie. 
 2. Add the code required to reproduce your issue in the forked repository
 3. Create an issue in the appropriate repository with STR in the issue description **AND** a link to the forked repository
 
-We recommend forking with STR in order to leverage community support in reproducing issues. By doing this, we focus on fixing and responding to the actual issues.
+We recommend forking with STR in order to leverage community support in reproducing issues. By doing this, we can focus on fixing and responding to the actual issues.
 
 > We give priority to issues that follow the above process (ie. has a forked repository for us to clone and clear STR.
 
