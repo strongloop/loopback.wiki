@@ -12,7 +12,7 @@ This is a formal guide on what to do when you run into issues while using LoopBa
 
 ####2. Report the issue using an appropriate channel
 
-As we officially support multiple channels for specific purposes, please choose the SINGLE most appropriate channel to report your issue to.
+While we officially support multiple channels for specific purposes, please choose the SINGLE most appropriate channel to report your issue to.
 
 ---
 
