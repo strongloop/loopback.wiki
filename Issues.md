@@ -1,5 +1,5 @@
-- STR - Steps-to-reproduce
-- PR - Pull request
+- STR = Steps-to-reproduce
+- PR = Pull request
 
 ---
 
