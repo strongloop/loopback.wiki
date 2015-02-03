@@ -41,6 +41,6 @@ For bug reports related to specific LoopBack dependencies (ie. `loopback-connect
 
 These are the only channels we officially support, any unlisted channels (such as IRC) are *NOT* supported.
 
-###3. Wait for a response
+####3. Wait for a response
 
 We actively monitor the officially supported channels and generally respond as soon as possible.
