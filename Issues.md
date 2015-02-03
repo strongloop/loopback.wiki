@@ -28,7 +28,7 @@ We officially support multiple channels for specific purposes. Please choose the
 
 - https://github.com/strongloop/loopback/issues
 
-For feature requests or enhancements related to specific LoopBack dependencies (ie. `loopback-connector-mysql`), please create an issue in the repository itself (ie. https://github.com/strongloop/loopback-connector-mysql/issues).
+For feature/enhancement requests related to specific LoopBack dependencies (ie. `loopback-connector-mysql`), please create an issue in the repository itself (ie. https://github.com/strongloop/loopback-connector-mysql/issues).
 
 #####Bug report
 
