@@ -43,4 +43,4 @@ These are the only channels we officially support, any unlisted channels (such a
 
 ###3. Wait for a response
 
-We are actively monitor the officially supported channels and generally respond as soon as possible.
+We actively monitor the officially supported channels and generally respond as soon as possible.
