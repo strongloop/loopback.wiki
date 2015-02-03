@@ -16,8 +16,6 @@ We officially support multiple channels for specific purposes. Please choose the
 
 > Please try your best to post issues to the correct repository (ie. post "boot" related issues to `loopback-boot`, "REST" and "remoting" related issues to `strong-remoting`, etc). If you cannot determine which project to report the issue to, post the issue in the LoopBack repository itself.
 
----
-
 #####Question
 
 - [Google Groups](https://groups.google.com/forum/#!forum/loopbackjs)
@@ -43,8 +41,6 @@ We recommend forking with STR in order to leverage community support in reproduc
 > We give priority to issues that follow the above process (ie. has a forked repository for us to clone and clear STR.
 
 For bug reports related to specific LoopBack dependencies (ie. `loopback-connector-mongodb`), please create an issue in the repository itself (ie. https://github.com/strongloop/loopback-connector-mongodb/issues).
-
----
 
 These are the only channels we officially support, any unlisted channels (such as IRC) are **NOT** supported.
 
