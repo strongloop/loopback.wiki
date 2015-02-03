@@ -1,3 +1,7 @@
+#DRAFT
+
+---
+
 This is a formal guide on what to do when you run into issues while using LoopBack.
 
 - [1. Determine the issue type](https://github.com/strongloop/loopback/wiki/Issues#1-determine-the-issue-type)
