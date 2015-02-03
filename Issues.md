@@ -1,3 +1,8 @@
+STR - Steps-to-reproduce
+PR - Pull request
+
+---
+
 This is a formal guide on what to do when you run into issues while using LoopBack.
 
 - [1. Determine the issue type](https://github.com/strongloop/loopback/wiki/Issues#1-determine-the-issue-type)
@@ -13,6 +18,8 @@ This is a formal guide on what to do when you run into issues while using LoopBa
 ####2. Report the issue using an appropriate channel
 
 We officially support multiple channels for specific purposes. Please choose the **SINGLE** most appropriate channel to report your issue to.
+
+> Please try your best to post issues to the correct repository (ie. post "boot" related issues to `loopback-boot`, "REST" and "remoting" related issues to `strong-remoting`, etc). If you cannot determine which project to report the issue to, post the issue in the LoopBack repository itself.
 
 ---
 
