@@ -48,7 +48,7 @@ We recommend forking with STR in order to leverage community support in reproduc
 
 For bug reports related to specific LoopBack dependencies (ie. `loopback-connector-mongodb`), please create an issue in the repository itself (ie. https://github.com/strongloop/loopback-connector-mongodb/issues).
 
-These are the only channels we officially support, any unlisted channels (ie. IRC) are **NOT** supported.
+**These are the only channels we officially support, any unlisted channels (ie. IRC) are NOT supported.**
 
 ####3. Wait for a response
 
