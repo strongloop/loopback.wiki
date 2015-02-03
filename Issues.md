@@ -6,7 +6,7 @@ This is a formal guide on what to do when you run into issues while using LoopBa
 
 ####1. Determine the issue type
 
-- [Question](https://github.com/strongloop/loopback/wiki/Issues#questions)
+- [Question](https://github.com/strongloop/loopback/wiki/Issues#question)
 - [Feature request/enhancement request](https://github.com/strongloop/loopback/wiki/Issues#feature-requests-and-enhancements)
 - [Bug report](https://github.com/strongloop/loopback/wiki/Issues#questions)
 
@@ -16,7 +16,7 @@ As we officially support multiple channels for specific purposes, please choose 
 
 ---
 
-#####Questions
+#####Question
 
 - [Google Groups](https://groups.google.com/forum/#!forum/loopbackjs)
 - [StackOverflow](http://stackoverflow.com/questions/tagged/loopbackjs)
@@ -24,13 +24,13 @@ As we officially support multiple channels for specific purposes, please choose 
 
 > While we support questions through Gitter, we prefer posting to Google Groups so that others may benefit from the discussions.
 
-#####Feature/enhancement requests
+#####Feature/enhancement request
 
 - https://github.com/strongloop/loopback/issues
 
 For feature requests or enhancements related to specific LoopBack dependencies (ie. `loopback-connector-mysql`), please create an issue in the repository itself (ie. https://github.com/strongloop/loopback-connector-mysql/issues).
 
-#####Bug reports
+#####Bug report
 
 If possible, please submit a pull request to http://github.com/strongloop/loopback-sandbox with the steps-to-reproduce (STR) the issue in the message. We want to leverage community support in reproducing issues, meaning we will prioritize issues that include STRs.
 
