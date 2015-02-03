@@ -22,7 +22,7 @@ We officially support multiple channels for specific purposes. Please choose the
 - [StackOverflow](http://stackoverflow.com/questions/tagged/loopbackjs)
 - [Gitter](https://gitter.im/strongloop/loopback)
 
-> While we support questions through Gitter, we prefer posting to Google Groups so that others may benefit from the discussions.
+> While we support questions through Gitter, we prefer posting to Google Groups so others may benefit from the discussions.
 
 #####Feature/enhancement request
 
