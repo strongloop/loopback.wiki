@@ -30,7 +30,7 @@ For feature requests or enhancements related to specific LoopBack dependencies (
 
 If possible, please submit a pull request to http://github.com/strongloop/loopback-sandbox with the steps-to-reproduce (STR) the issue in the message. We want to leverage community support in reproducing issues, meaning we will prioritize issues that include STRs.
 
-- https://github.com/strongloop/loopback/issues - Create an issue and link to the loopback-sandbox PR
+- https://github.com/strongloop/loopback/issues - Create an issue and link to the `loopback-sandbox` PR
 - https://github.com/strongloop/loopback-sandbox - Submit a PR with the STR for the issue
 
 > We also support links to external GitHub repos (ie. a repository under your own account) for STRs. In this case, just create an issue and link to your repo instead.
