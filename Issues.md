@@ -18,13 +18,18 @@ As we officially support multiple channels for specific purposes, please choose 
 - [StackOverflow](http://stackoverflow.com/questions/tagged/loopbackjs)
 - [Gitter](https://gitter.im/strongloop/loopback)
 
+> While we support questions through Gitter, we prefer posting to Google Groups so that others may benefit from the discussions.
+
 #####Feature requests
 
 - https://github.com/strongloop/loopback/issues
 
 #####Bug reports
 
-- https://github.com/strongloop/loopback/issues
+If possible, please submit a pull request to http://github.com/strongloop/loopback-sandbox with the steps-to-reproduce (STR) the issue in the message. We want to leverage community support in reproducing issues, meaning we will prioritize issues that include STRs.
+
+- https://github.com/strongloop/loopback/issues - Create an issue and link to the loopback-sandbox PR
+- https://github.com/strongloop/loopback-sandbox - Submit a PR with the STR for the issue
 
 ---
 
@@ -32,4 +37,4 @@ These are the only channels we officially support, any unlisted channels (such a
 
 ###3. Wait for a response
 
-We are actively monitoring the the officially supported channels meaning you should receive a response shortly.
+We are actively monitor the officially supported channels and generally respond as soon as possible.
