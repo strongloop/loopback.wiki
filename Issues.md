@@ -20,11 +20,11 @@ As we officially support multiple channels for specific purposes, please choose 
 
 > While we support questions through Gitter, we prefer posting to Google Groups so that others may benefit from the discussions.
 
-#####Feature requests
+#####Feature requests and enhancements
 
 - https://github.com/strongloop/loopback/issues
 
-For feature requests related to specific LoopBack dependencies (ie. `loopback-connector-mysql`), please create an issue in the repository itself (ie. https://github.com/strongloop/loopback-connector-mysql/issues).
+For feature requests or enhancements related to specific LoopBack dependencies (ie. `loopback-connector-mysql`), please create an issue in the repository itself (ie. https://github.com/strongloop/loopback-connector-mysql/issues).
 
 #####Bug reports
 
