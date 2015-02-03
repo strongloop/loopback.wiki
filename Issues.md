@@ -31,6 +31,8 @@ If possible, please submit a pull request to http://github.com/strongloop/loopba
 - https://github.com/strongloop/loopback/issues - Create an issue and link to the loopback-sandbox PR
 - https://github.com/strongloop/loopback-sandbox - Submit a PR with the STR for the issue
 
+> We also support links to external GitHub repos (ie. a repository under your own account) for STRs. In this case, just create an issue and link to your repo instead. 
+
 ---
 
 These are the only channels we officially support, any unlisted channels (such as IRC) are *NOT* supported.
