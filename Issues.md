@@ -7,7 +7,7 @@ This is a formal guide on what to do when you run into issues while using LoopBa
 ####1. Determine the issue type
 
 - [Question](https://github.com/strongloop/loopback/wiki/Issues#question)
-- [Feature request/enhancement request](https://github.com/strongloop/loopback/wiki/Issues#feature-requests-and-enhancements)
+- [Feature request/enhancement request](https://github.com/strongloop/loopback/wiki/Issues#featureenhancement-request)
 - [Bug report](https://github.com/strongloop/loopback/wiki/Issues#questions)
 
 ####2. Report the issue using an appropriate channel
