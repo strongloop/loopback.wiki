@@ -2,7 +2,7 @@ This is a formal guide on what to do when you run into an issue.
 
 - [1. Determine the issue type](https://github.com/strongloop/loopback/wiki/Issues#1-determine-the-issue-type)
 - [2. Report the issue using an appropriate channel](https://github.com/strongloop/loopback/wiki/Issues#2-report-the-issue-using-an-appropriate-channel)
-- [Determine the issue type](https://github.com/strongloop/loopback/wiki/Issues#1-determine-the-issue-type)
+- [3. Wait for a response](https://github.com/strongloop/loopback/wiki/Issues#3-wait-for-a-response)
 
 ####1. Determine the issue type
 
