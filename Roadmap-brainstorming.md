@@ -43,6 +43,25 @@ This issue tracks design/implementation gaps in LoopBack.
     - [ ] Join/GroupBy/...
     - [ ] Add executeNative() to DataSource
 
+    - [ ] Support more flags for model properties, such as persistent and serializable
+    - [ ] Regexp match
+    - [ ] Transaction for RDBMSs
+    - [ ] Per-method hooks
+    - [ ] Cascade deletions
+    - [ ] Model inheritance and mixins
+    - [ ] Performance in mapped DB operations, such as find multiple instances by ids from the through model.
+    - [ ] Flexible validations
+    - [ ] Declarative property constraints/conversion/formatting/defaults
+    - [ ] More settings for id properties, uuid, autoIncrement
+    - [ ] Composite id
+    - [ ] Rough edges for relations (embedded, hasMany-through)
+    - [ ] Make emitted events consistent 
+    - [ ] Property defaults and database defaults
+    - [ ] Promises
+    - [ ] Messaging types of connectors
+    - [ ] More connectors
+    - [ ] Add more aggregation capabilities for the data graph
+
   * Architecture
     - [ ] Pluggable authentication providers decoupled from the user model
     - [ ] Component/plugin architecture
