@@ -13,23 +13,24 @@ This issue tracks design/implementation gaps in LoopBack.
   * strong-remoting
     - [ ] Consistent HTTP mapping following common REST practice/style
     - [ ] Hierarchical resolution and mapping of HTTP request to Node.js methods
-    - [ ] Relation mapping to REST (model graph)
-    - [ ] APIs to enable/disable REST endpoints
     - [ ] API explorer reflects endpoint changes (for example, adding new remote models after explorer is initialized)
     - [ ] Messaging based programming model (WebSocket, IoT)
-    - [ ] Streaming support?
+    - [ ] Better Streaming support?
+    - [ ] Swagger 2.0 and RAML specs
     
   * LDL & strong-model
     - [ ] Namespaces for model names (app defines a `User` model that extends loopback core `User`) - see [#397](https://github.com/strongloop/loopback/issues/397)
-    - [ ] Model property metadata handling (validation, conversion, extension)
-    - [ ] Query filter normalization/validation
+    - [ ] Model property metadata handling (validation, conversion, extension, defaults)
+    - [ ] More settings for id properties, uuid, autoIncrement
     - [ ] Unify method metadata with property definitions
     - [ ] A way to describe aggregated models
+    - [ ] Ability to define new types
+    - [ ] Better way to handle inheritance and mixins (including how to extend built-in models)
 
   * ORM    
-    - [ ] Polish CRUD method signatures
+    - [ ] Polish CRUD method signatures (WIP)
     - [ ] Options for referencial integrity handling 
-    - [ ] Flexible hooks for Model and remoting lifecycle
+    - [ ] Flexible hooks for Model and remoting lifecycle (WIP)
     - [ ] Relation optimization
     - [ ] Index/relation handling in automigrate/autoupdate
     - [ ] Refactor SQL based connectors to extract common code into the base SQL connector
@@ -42,25 +43,13 @@ This issue tracks design/implementation gaps in LoopBack.
     - [ ] RDBMS transaction
     - [ ] Join/GroupBy/...
     - [ ] Add executeNative() to DataSource
-
     - [ ] Support more flags for model properties, such as persistent and serializable
     - [ ] Regexp match
-    - [ ] Transaction for RDBMSs
-    - [ ] Per-method hooks
-    - [ ] Cascade deletions
-    - [ ] Model inheritance and mixins
     - [ ] Performance in mapped DB operations, such as find multiple instances by ids from the through model.
     - [ ] Flexible validations
-    - [ ] Declarative property constraints/conversion/formatting/defaults
-    - [ ] More settings for id properties, uuid, autoIncrement
-    - [ ] Composite id
     - [ ] Rough edges for relations (embedded, hasMany-through)
-    - [ ] Make emitted events consistent 
-    - [ ] Property defaults and database defaults
-    - [ ] Promises
-    - [ ] Messaging types of connectors
-    - [ ] More connectors
-    - [ ] Add more aggregation capabilities for the data graph
+    - [ ] Make emitted events consistent
+    - [ ] Add more composition/aggregation capabilities for the data graph
 
   * Architecture
     - [ ] Pluggable authentication providers decoupled from the user model
@@ -75,32 +64,18 @@ This issue tracks design/implementation gaps in LoopBack.
     - [ ] mediations
 
   * Security
-    - [ ] ACL for `include`
+    - [ ] Enforce ACLs at each model level for aggregated model operations, including inclusion and navigation of related models
+    - [ ] Best practice security guide with LoopBack
 
   * Performance
 
   * Express
-    - [ ] Find out the common combination of middlewares and make them default to LoopBack apps
-    - [ ] Improve existing express middlewares
-    - [ ] Add missing middlewares such as metrics monitoring
-    - [ ] Improve stream processing
+    - [ ] Middleware ordering
 
-  * Swagger 3.0 spec
+  * ES6/7 features and other ideas from TypeScript/AtScript/6to5
+    - [ ] ES6 Promises
+    - [ ] ES6 generators
+    - [ ] ES7 async/await
+    - [ ] AtScript annotations
+    
 
-My ambition for a LoopBack model will be:
-
-1. A model has a list of managed properties and optional open properties
-2. A model has a list of connections to other models or services
-    - relations
-    - scopes
-    - custom methods
-3. A model can have extra metadata for persistence/transfer/remoting
-4. A model can have behaviors (methods) mixed in from connectors or custom code
-5. The model properties and connections form a model graph
-6. The model graph allows you to read/write local states (properties) and connected states (connections)
-7. The model graph allows you to navigate following connections
-8. The model graph has the ability to pick and choose what information to be selected
-    - select a list of instances 
-    - select a list of properties for a given instance
-    - select a list of connected instances or data
-    - embed the data or embed the links
