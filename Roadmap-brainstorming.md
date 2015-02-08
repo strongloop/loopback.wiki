@@ -50,6 +50,7 @@ This issue tracks design/implementation gaps in LoopBack.
     - [ ] Rough edges for relations (embedded, hasMany-through)
     - [ ] Make emitted events consistent
     - [ ] Add more composition/aggregation capabilities for the data graph
+    - [ ] Multitenant and/or sharding
 
   * Architecture
     - [ ] Pluggable authentication providers decoupled from the user model
@@ -78,4 +79,3 @@ This issue tracks design/implementation gaps in LoopBack.
     - [ ] ES7 async/await
     - [ ] AtScript annotations
     
-
