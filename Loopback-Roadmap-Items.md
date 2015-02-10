@@ -71,6 +71,8 @@ This issue tracks design/implementation gaps in LoopBack.
 
   * Express
     - [ ] Middleware ordering
+    - [ ] Co-routine style middleware
+    - [ ] Code generators to provision opinionated frameworks
 
   * ES6/7 features and other ideas from TypeScript/AtScript/6to5
     - [ ] ES6 Promises
