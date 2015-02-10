@@ -18,6 +18,7 @@ This issue tracks design/implementation gaps in LoopBack.
     - [ ] Messaging based programming model such as WebSocket, IoT, maybe strong-messaging (9)
     - [ ] Better Streaming support? (4)
     - [ ] Swagger 2.0 and RAML specs (2)
+    - [ ] Allow 3rd parties to provide a npm module implementing a custom transport/adapter 
     
   * LDL & strong-model
     - [ ] Model property metadata handling (validation, conversion, extension, defaults) (5)
