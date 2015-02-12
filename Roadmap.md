@@ -1,12 +1,10 @@
 This issue tracks design/implementation gaps in LoopBack.
 
 1. Categories
-  * Impacts
     - Functional enhancements (FE)
     - Breaking API changes (API) 
     - New programming models (PM)
     - Internal refactoring (IR)
-  * Efforts
 
 2. High level issues
 
