@@ -63,10 +63,10 @@ This issue tracks design/implementation gaps in LoopBack.
     - [ ] Dependency injection (5)
 
   * Security
-    - [ ] Enforce ACLs at each model level for aggregated model operations, including inclusion and navigation of related models (8)
-    - [ ] Post-operation ACL checks (7)
+    - [ ] Enforce ACLs at each model level for aggregated model operations, including inclusion and navigation of related models (9)
+    - [ ] Post-operation ACL checks (9)
     - [ ] Best practice security guide with LoopBack (7)
-    - [ ] More fine-grained ACL hooks (6)
+    - [ ] More fine-grained ACL hooks (9)
 
   * Express
     - [ ] Middleware ordering
