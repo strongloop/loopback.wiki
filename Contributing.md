@@ -4,7 +4,7 @@ Thank you for your interest in contributing to LoopBack!
 
 You can contribute in a number of ways:
 
-  * [Report an issue](#Reporting-an-issue).   Reporting it first will ensure that it is 
+  * [Report an issue](#reporting-an-issue).   Reporting it first will ensure that it is 
     in fact an issue, and there is not already a fix in the works.
   * After reporting a bug, go one step further and fix it.
   * Ensure that your effort is aligned with the project's roadmap by
@@ -16,17 +16,19 @@ You can contribute in a number of ways:
     making your contribution available under the terms of the
     [Contributor License Agreement](#contributor-license-agreement).
   * Submit a pull request through Github.
-  * Run tests (TBD).
+  * Run tests; see [Running tests](running-tests).
 
-### Reporting a bug
+### Reporting an issue
 
 Follow this basic process:
 
  1. Search [existing issues](https://github.com/strongloop/loopback/issues).  It's possible someone has already reported the same problem.
- 1. Make sure you have a [GitHub account](https://github.com/signup/free)
+ 1. Make sure you have a [GitHub account](https://github.com/signup/free).
  1. Create a [new issue](https://github.com/strongloop/loopback/issues) for the bug. Clearly describe the issue, including steps to reproduce. Make sure you fill in the earliest version that you know has the issue.
 
-### Submit a pull request
+For more information, see [Reporting issues](/Reporting-issues).
+
+### Submitting a pull request
 
 Follow the [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html).
 
@@ -36,19 +38,19 @@ Follow the [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html).
  1. Fork the repository on GitHub.
  1. Create a branch for you change/feature off of the master branch.
  1. Make your change. Remember to update tests as well as code! Always
-    run all the tests to assure nothing else was accidentally broken. For bugs, adding a failing test and submitting a pull request usually leads to the bug being fixed quickly. For features, include tests that cover the entire feature. For remote / client facing features, include integration tests in the [sample app](](https://github.com/strongloop/sls-sample-app).
- 1. Check for unnecessary whitespace with git diff --check before committing.
- 1. Make commits of logical units and push them to github.
- 1. The commit messages should be descriptive and follow 
+    run all the tests to assure nothing else was accidentally broken. For bugs, adding a failing test and submitting a pull request usually leads to the bug being fixed quickly. For features, include tests that cover the entire feature. For remote / client facing features, include integration tests in the [loopback-example-app](](https://github.com/strongloop/loopback-example-app).
+ 1. Check for unnecessary whitespace with `git diff --check` before committing.
+ 1. Make commits of logical units and push them to Github.
+ 1. Use a descriptive commit message, and follow 
     [50/72 format](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
- 1. Use GitHub's pull requests to submit the patch. Feel free to the pull
+ 1. Use GitHub's pull requests to submit the patch. Feel free to issue the pull
     request as soon as you have something partial to show and get reviewed. 
     You can add more commits to your pull request as you are progressing 
     on the implementation.  The title of the pull request should start 
     with "WIP" for "work in progress" when the pull request is not complete 
     yet.
- 1. Request a code review. Add a specific commiter to speed up this process. (eg. `@ritch`, `@raymondfeng`).
- 1. Make any requested changes and push to your fork. Make sure your changes are still based on the latest code (eg. `git rebase upstream/master`).
+ 1. Request a code review. Add a specific committer to speed up this process. (for example, `@ritch`, `@raymondfeng`).
+ 1. Make any requested changes and push to your fork. Make sure your changes are still based on the latest code (use `git rebase upstream/master`).
 
 ## Running Tests
 
@@ -68,11 +70,11 @@ Also, please read the source code before contributing. If something is confusing
 
 ## Signing patches 
 
-Like many open source projects, we need a contributor license agreement
-from you before we can merge in your changes.
+Like many open source projects, we need you to agree to a contributor license agreement 
+before we can merge in your changes.
 
 In summary, by submitting your code, you are granting us a right to use
-that code under the terms of this Agreement, including providing it to
+that code under the terms of this agreement, including providing it to
 others. You are also certifying that you wrote it, and that you are
 allowed to license it to us. You are not giving up your copyright in
 your work. The license does not change your rights to use your own
@@ -82,7 +84,7 @@ Contributor License Agreements are important because they define the
 chain of ownership of a piece of software. Some companies won't allow
 the use of free software without clear agreements around code ownership.
 That's why many open source projects collect similar agreements from
-contributors. The CLA here is based on the Apache CLA.
+contributors. The LoopBack CLA is based on the Apache CLA.
 
 To signify your agreement to these terms, add the following line to the
 bottom of your commit message. Use your real name and an actual e-mail
@@ -98,7 +100,6 @@ line, as follows:
 ```
 $ git commit -sm "Replace rainbows by unicorns"
 ```
-
 
 ### Contributor License Agreement ###
 
