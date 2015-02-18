@@ -1,5 +1,5 @@
 ## Overview 
-This page tracks design/implementation gaps in LoopBack.
+This page tracks design/implementation gaps in LoopBack, and plans to address them.
 
 Roadmap items fall into the following categories:
 
