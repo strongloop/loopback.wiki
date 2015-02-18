@@ -1,5 +1,12 @@
 Thank you for your interest in contributing to LoopBack!
 
+ - [How to contribute](#how-to-contribute)
+ - [Reporting an issue](#reporting-an-issue)
+ - [Submitting a pull request](#submitting-a-pull-request)
+ - [Running rests](#running-tests)
+ - [Signing patches](#signing-patches)
+ - [Contributor License Agreement](#contributor-license-agreement)
+
 ## How to contribute
 
 You can contribute in a number of ways:
@@ -15,10 +22,16 @@ You can contribute in a number of ways:
   * [Sign your patches](#signing-patches) to indicate that your are
     making your contribution available under the terms of the
     [Contributor License Agreement](#contributor-license-agreement).
-  * Submit a pull request through Github.
+  * [Submit a pull request](#submitting-a-pull-request) through Github.
   * Run tests; see [Running tests](#running-tests).
 
-### Reporting an issue
+### Where to start
+
+If you are looking to contribute, but aren't sure where to start, review open pull requests for the module.  For example: [LoopBack open pull requests](https://github.com/strongloop/loopback/pulls). 
+
+Also, please read the source code before contributing. If something is confusing, poorly documented, poorly commented, or could otherwise be improved: open a GitHub issue and link to the file and line of code with a useful description of what you would like to see or think is missing.
+
+## Reporting an issue
 
 Follow this basic process:
 
@@ -28,7 +41,7 @@ Follow this basic process:
 
 For more information, see [Reporting issues](/Reporting-issues).
 
-### Submitting a pull request
+## Submitting a pull request
 
 Follow the [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html).
 
@@ -52,7 +65,7 @@ Follow the [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html).
  1. Request a code review. Add a specific committer to speed up this process. (for example, `@ritch`, `@raymondfeng`).
  1. Make any requested changes and push to your fork. Make sure your changes are still based on the latest code (use `git rebase upstream/master`).
 
-## Running Tests
+## Running tests
 
 All LoopBack projects follow the same convention for running tests. To run a projects test suite, change to the project's directory and run:
 
@@ -61,12 +74,6 @@ npm test
 ```
 
 If a test is failing, you should open an issue on the appropriate repositories GitHub issues page.
-
-## Where to start
-
-If you are looking to contribute, but aren't sure where to start, review open pull requests for the module.  For example: [LoopBack open pull requests](https://github.com/strongloop/loopback/pulls). 
-
-Also, please read the source code before contributing. If something is confusing, poorly documented, poorly commented, or could otherwise be improved: open a GitHub issue and link to the file and line of code with a useful description of what you would like to see or think is missing.
 
 ## Signing patches 
 
@@ -101,7 +108,7 @@ line, as follows:
 $ git commit -sm "Replace rainbows by unicorns"
 ```
 
-### Contributor License Agreement ###
+## Contributor License Agreement
 
 ```
   Individual Contributor License Agreement
