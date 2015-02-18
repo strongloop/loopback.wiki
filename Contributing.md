@@ -1,14 +1,12 @@
-Thank you for your interest in contributing to an open source project
-administered by StrongLoop.
+Thank you for your interest in contributing to LoopBack!
 
 ## How to contribute
 
 You can contribute in a number of ways:
 
-  * [Report a bug](#how-to-report-a-bug).   Reporting it first will ensure that it is in fact an issue,
-     and there is not already a fix in the works.
+  * [Report an issue](#Reporting-an-issue).   Reporting it first will ensure that it is 
+    in fact an issue, and there is not already a fix in the works.
   * After reporting a bug, go one step further and fix it.
-  * Run tests _Do we want to suggest external people do this_?
   * Ensure that your effort is aligned with the project's roadmap by
     talking to the maintainers, especially if you are going to spend a
     lot of time on it.
@@ -18,6 +16,7 @@ You can contribute in a number of ways:
     making your contribution available under the terms of the
     [Contributor License Agreement](#contributor-license-agreement).
   * Submit a pull request through Github.
+  * Run tests (TBD).
 
 ### Reporting a bug
 
