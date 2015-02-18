@@ -16,7 +16,7 @@ You can contribute in a number of ways:
     making your contribution available under the terms of the
     [Contributor License Agreement](#contributor-license-agreement).
   * Submit a pull request through Github.
-  * Run tests; see [Running tests](running-tests).
+  * Run tests; see [Running tests](#running-tests).
 
 ### Reporting an issue
 
