@@ -3,7 +3,7 @@ Thank you for your interest in contributing to LoopBack!
  - [How to contribute](#how-to-contribute)
  - [Reporting an issue](#reporting-an-issue)
  - [Submitting a pull request](#submitting-a-pull-request)
- - [Running rests](#running-tests)
+ - [Running tests](#running-tests)
  - [Signing patches](#signing-patches)
  - [Contributor License Agreement](#contributor-license-agreement)
 
