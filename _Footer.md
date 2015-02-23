@@ -1,1 +1,1 @@
-[[Home]] | [[Contributing]] | [[Issues]]
+[[Home]] | [[Reporting Issues]] | [[Contributing]]
