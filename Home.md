@@ -2,5 +2,6 @@ Welcome to [LoopBack](http://loopback.io), an open source [Node.js](http://nodej
 
 This wiki is here to provide specific guidelines to important topics related to the project. For the official LoopBack documentation, see http://docs.strongloop.com/display/LB/LoopBack.
 
-- [[Contributing]]
+- [[Contributing code]]
+- [[Contributing documentation]]
 - [[Reporting Issues]]
