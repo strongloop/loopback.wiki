@@ -1,1 +1,1 @@
-See http://docs.strongloop.com/display/public/LB/Contributing+to+LoopBack+documentation.
+See [the official contributing LoopBack documentation](http://docs.strongloop.com/display/public/LB/Contributing+to+LoopBack+documentation).
