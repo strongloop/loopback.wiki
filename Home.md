@@ -4,4 +4,4 @@ This wiki is here to provide specific guidelines to important topics related to 
 
 - [[Contributing code]]
 - [[Contributing documentation]]
-- [[Reporting Issues]]
+- [[Reporting issues]]
