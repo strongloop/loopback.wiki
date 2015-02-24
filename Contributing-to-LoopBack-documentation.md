@@ -1,0 +1,1 @@
+http://docs.strongloop.com/display/public/LB/Contributing+to+LoopBack+documentation
