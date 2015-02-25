@@ -7,9 +7,9 @@ This is a guide on what to do when you run into issues while using LoopBack.
 ##1. Determine the issue type
 
 There are three basic types of issues:
-- [Question](https://github.com/strongloop/loopback/wiki/Issues#question)
-- [Feature request/enhancement request](https://github.com/strongloop/loopback/wiki/Issues#featureenhancement-request)
-- [Bug report](https://github.com/strongloop/loopback/wiki/Issues#bug-report)
+- [Question](#question)
+- [Feature request/enhancement request](#featureenhancement-request)
+- [Bug report](#bug-report)
 
 ###Question
 
