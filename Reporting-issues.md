@@ -1,8 +1,8 @@
 This is a guide on what to do when you run into issues while using LoopBack.
 
-1. [Determine the issue type](https://github.com/strongloop/loopback/wiki/Issues#1-determine-the-issue-type)
-1. [Report the issue using an appropriate channel](https://github.com/strongloop/loopback/wiki/Issues#2-report-the-issue-using-an-appropriate-channel)
-1. [Wait for a response](https://github.com/strongloop/loopback/wiki/Issues#3-wait-for-a-response)
+1. [Determine the issue type](#1-determine-the-issue-type)
+1. [Report the issue using an appropriate channel](#2-report-the-issue-using-an-appropriate-channel)
+1. [Wait for a response](#3-wait-for-a-response)
 
 ##1. Determine the issue type
 
