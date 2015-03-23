@@ -1,6 +1,6 @@
 Welcome to [LoopBack](http://loopback.io), an open source [Node.js](http://nodejs.org/) framework built on top of [Express](http://expressjs.com/).
 
-This wiki is here to provide guidelines to project level topics. For usage related topics, see the [official LoopBack documentation](http://docs.strongloop.com/display/LB/LoopBack).
+This wiki provides guidelines specific to project level topics. For usage related topics, see the [official LoopBack documentation](http://docs.strongloop.com/display/LB/LoopBack).
 
 - [Bug reports](https://github.com/strongloop/loopback/wiki/Reporting-issues#bug-report)
 - [[Contributing code]]
