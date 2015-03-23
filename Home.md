@@ -5,5 +5,6 @@ This wiki is here to provide specific guidelines to important topics related to 
 - [Bug reports](https://github.com/strongloop/loopback/wiki/Reporting-issues#bug-report)
 - [[Contributing code]]
 - [[Contributing documentation]]
+- [Feature/enhancements requests](https://github.com/strongloop/loopback/wiki/Reporting-issues#featureenhancement-request)
 - [Questions](https://github.com/strongloop/loopback/wiki/Reporting-issues#question)
 - [[Reporting issues]]
