@@ -4,4 +4,5 @@ This wiki is here to provide specific guidelines to important topics related to 
 
 - [[Contributing code]]
 - [[Contributing documentation]]
+- [Questions](https://github.com/strongloop/loopback/wiki/Reporting-issues#question)
 - [[Reporting issues]]
