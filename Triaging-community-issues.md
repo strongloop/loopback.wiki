@@ -20,5 +20,5 @@ Issues completing the triaging process should be marked as a feature or a bug. T
 
 #### Other
 
-- Questions should be redirected to the mailing list and closed immediately
-- Discussions should marked with the discussion label and **NOT** marked with any of the above triaging labels
+- Issues that are questions should be redirected to the mailing list and closed immediately
+- Issues that are discussions should labeled as such and left open for commenting
