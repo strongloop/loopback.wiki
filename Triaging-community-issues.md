@@ -1,4 +1,4 @@
-Labels for community issues should only be in **ONE** of the following states at all times:
+Labels for community issues should only be in **ONE** of the following four states at all times:
 
 # 1. Unlabeled
 
@@ -17,6 +17,8 @@ The information in the issue is insufficient to determine whether the issue is a
 Issues completing the triaging process should be marked as a feature or a bug. These are now ready for planning.
 
 ---
+
+# Notes
 
 New issues start in an un-labelled state. During triage, the issue is labelled as "bug" or "enhancement" when the requirements and/or steps-to-reproduce are clear.
 
