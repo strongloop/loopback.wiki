@@ -21,4 +21,4 @@ Issues completing the triaging process should be marked as a feature or a bug. T
 #### Other types of issues
 
 - Questions should be redirected to the mailing list and closed immediately
-- Discussions should labeled as such and left open for commenting
+- Discussions should be left open for commenting
