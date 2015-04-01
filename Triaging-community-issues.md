@@ -14,6 +14,8 @@ The information in the issue is insufficient to determine whether the issue is a
 
 # 4. Feature/Bug
 
+Issues completing the triaging process should be marked as a feature or a bug. These are now ready for planning.
+
 ---
 
 New issues start in an un-labelled state. During triage, the issue is labelled as "bug" or "enhancement" when the requirements and/or steps-to-reproduce are clear.
