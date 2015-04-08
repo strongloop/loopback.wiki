@@ -20,6 +20,10 @@ To come up with a general strategy on how to implement benchmarking in all relev
 
 We will create a `benchmarks` directory in each relevant LoopBack repository to store benchmark related tests/code.
 
+##### Tools
+
+- [Apache AB](http://httpd.apache.org/docs/2.2/programs/ab.html)
+- [node-memwatch](https://github.com/lloyd/node-memwatch)
 ##### Actionable items
 
 - [ ] Spike on a tool that operates like [`mocha`](http://mochajs.org/), but for benchmarking
