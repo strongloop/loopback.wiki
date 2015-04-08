@@ -28,8 +28,8 @@ We will create a `benchmarks` directory in each relevant LoopBack repository to 
 
 ##### Tools
 
-- [Apache AB](http://httpd.apache.org/docs/2.2/programs/ab.html)
-- [node-memwatch](https://github.com/lloyd/node-memwatch)
+- [Apache AB](http://httpd.apache.org/docs/2.2/programs/ab.html) - Load testing
+- [node-memwatch](https://github.com/lloyd/node-memwatch) - Leak detection/Soak testing
 
 ##### Actionable items
 
