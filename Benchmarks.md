@@ -10,12 +10,13 @@ To come up with a general strategy on how to implement benchmarking in all relev
 
 ##### Questions
 
-- Which areas do we cover (CPU, memory, leaks, requests per second, etc)
-- Which repositories will we cover (remoting, juggler, connectors, etc)
-- Which repositories do we start with (connectors first, then juggler, then remoting, etc)
-- How do we organize coverage? (module level benchmarks in repos, integration level benchmarks in loopback, etc)
-- What tooling will we use? (Apache AB, node-memwatch, etc)
-- How will we automate? (CI, regressions, etc)
+- Which areas do we cover (CPU, memory, leaks, requests per second, etc)?
+- Which repositories will we cover (remoting, juggler, connectors, etc)?
+- Which repositories do we start with (connectors first, then juggler, then remoting, etc)?
+- How do we organize coverage (module level benchmarks in repos, integration level benchmarks in loopback, etc)?
+- What tooling will we use (Apache AB, node-memwatch, etc)?
+- How will we automate (CI, regressions, etc)?
+- How will we organize the items in the `benchmarks` directory? (by feature, regressions, etc)?
 
 ##### Actionable items
 
