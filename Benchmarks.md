@@ -6,9 +6,7 @@ Various reports have been coming in regarding LoopBack memory leaks and performa
 
 To come up with a general strategy on how to implement benchmarking in all relevant LoopBack repositories.
 
-#### Strategy
-
-##### Questions
+#### Questions
 
 - Which areas do we cover (CPU, memory, leaks, requests per second, etc)?
 - Which repositories will we cover (remoting, juggler, connectors, etc)?
@@ -17,6 +15,8 @@ To come up with a general strategy on how to implement benchmarking in all relev
 - What tooling will we use (Apache AB, node-memwatch, etc)?
 - How will we automate (CI, regressions, etc)?
 - How will we organize the items in the `benchmarks` directory? (by feature, regressions, etc)?
+
+#### Strategy
 
 ##### Actionable items
 
