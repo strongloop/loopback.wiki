@@ -21,3 +21,14 @@ The purpose of this Wiki is to gather the team's thoughts on how to approach the
 - Performance area coverage
    - CPU
    - Memory usage
+
+## Strategy
+
+### Questions
+
+- Which repos do we cover?
+- Which repos do we start with?
+
+### Actionable Items
+
+- [ ] Create a `benchmarks` directory in each LoopBack related repo for module level benchmarks
