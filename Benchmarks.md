@@ -20,7 +20,7 @@ To come up with a general strategy on how to implement benchmarking in all relev
 
 We will create a `benchmarks` directory in each relevant LoopBack repository to store benchmark related tests/code.
 
-##### Benchmarking types
+##### [Software performance testing](http://en.wikipedia.org/wiki/Software_performance_testing)
 
 - [Load testing](http://en.wikipedia.org/wiki/Load_testing)
 
