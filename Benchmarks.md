@@ -2,33 +2,24 @@
 
 ## Issue
 
-Various reports have been coming in regarding LoopBack memory leaks, performance issues, etc. At this time, we do not have sufficient insight into which particular areas or high level overviews on which areas need attending to.
+Various reports have been coming in regarding LoopBack memory leaks and performance issues. At this time, we do not have sufficient insight into areas that need attending to.
 
 ## Purpose
 
-The purpose of this Wiki is to gather the team's thoughts on how to approach the issue of benchmarking from various angles.
-
-## Ideas
-
-- Multiple depths
-  - Module level
-    - Each connector
-    - Juggler
-    - Remoting
-  - Integration level
-    - LoopBack
-- Each repo will contain a `benchmarks` dir
-- Performance area coverage
-   - CPU
-   - Memory usage
+To come up with a general strategy on how to implement benchmarking in all relevant LoopBack repositories.
 
 ## Strategy
 
 ### Questions
 
-- Which repos do we cover?
-- Which repos do we start with?
+- Which areas do we cover (CPU, memory, leaks, requests per second, etc)
+- Which repositories will we cover (remoting, juggler, connectors, etc)
+- Which repositories do we start with (connectors first, then juggler, then remoting, etc)
+- How do we organize coverage? (module level benchmarks in repos, integration level benchmarks in loopback, etc)
+- What tooling will we use? (Apache AB, node-memwatch, etc)
+- How will we automate? (CI, regressions, etc)
 
-### Actionable Items
+## Actionable items
 
+- Spike on a tool that operates like mocha, but for benchmarking
 - Create a `benchmarks` directory in each LoopBack related repo for module level benchmarks
