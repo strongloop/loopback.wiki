@@ -18,6 +18,10 @@ To come up with a general strategy on how to implement benchmarking in all relev
 
 #### Strategy
 
+We will create a `benchmarks` directory in each relevant LoopBack repository to store benchmark related tests/code.
+
+@raymond/@ritch Please add more here.
+
 ##### Actionable items
 
 - [ ] Spike on a tool that operates like [`mocha`](http://mochajs.org/), but for benchmarking
