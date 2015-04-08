@@ -31,4 +31,4 @@ The purpose of this Wiki is to gather the team's thoughts on how to approach the
 
 ### Actionable Items
 
-- [ ] Create a `benchmarks` directory in each LoopBack related repo for module level benchmarks
+- Create a `benchmarks` directory in each LoopBack related repo for module level benchmarks
