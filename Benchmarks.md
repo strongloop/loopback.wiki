@@ -17,7 +17,7 @@ To come up with a general strategy on how to implement benchmarking in all relev
 - What tooling will we use? (Apache AB, node-memwatch, etc)
 - How will we automate? (CI, regressions, etc)
 
-#### Actionable items
+###### Actionable items
 
 - Spike on a tool that operates like mocha, but for benchmarking
 - Create a `benchmarks` directory in each LoopBack related repo for module level benchmarks
