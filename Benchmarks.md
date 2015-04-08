@@ -24,6 +24,7 @@ We will create a `benchmarks` directory in each relevant LoopBack repository to 
 
 - [Load testing](http://en.wikipedia.org/wiki/Load_testing)
 - [Stress testing](http://en.wikipedia.org/wiki/Stress_testing)
+- [Soak testing](http://en.wikipedia.org/wiki/Software_performance_testing#Soak_testing)
 
 ##### Tools
 
