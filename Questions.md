@@ -8,4 +8,4 @@ Please ask questions on:
 
 - Google Groups
 - StackOverflow
-- Gitter - While we support questions through Gitter, we prefer posting to Google Groups so others may benefit from the discussions.
+- Gitter (supported, but we prefer posting to Google Groups so others may benefit from the discussions)
