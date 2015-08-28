@@ -13,7 +13,7 @@ We categorize issues into three types:
 
 ###Questions
 
-For the quickest response, ask questions in one of these forums instead of opening an issue (we usually close questions issues right away):
+For the quickest response, ask questions in one of these forums instead of opening an issue (question issues are closed right away unless they are legitimate bugs or feature requests):
 
 - [Google Groups](https://groups.google.com/forum/#!forum/loopbackjs)
 - [StackOverflow](http://stackoverflow.com/questions/tagged/loopbackjs)
