@@ -1,4 +1,4 @@
-**DO NOT post questions using GitHub issues (we only accept feature requests and bug reports there). Questions posted to GitHub issues will be closed immediately.**
+**Questions posted to GitHub issues will be closed immediately as we only accept feature requests and bug reports there. DO NOT post questions to GitHub issues**
 
 Please ask questions on:
 
