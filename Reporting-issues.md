@@ -19,7 +19,7 @@ For the quickest response, ask questions in one of these forums instead of openi
 - [StackOverflow](http://stackoverflow.com/questions/tagged/loopbackjs)
 - [Gitter](https://gitter.im/strongloop/loopback) - While we support questions through Gitter, we prefer posting to Google Groups so others may benefit from the discussions.
 
-**These are the only channels we officially support.  Other channels (such as IRC) are NOT supported.**
+
 
 ###Feature/enhancement request
 
