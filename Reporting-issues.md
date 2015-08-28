@@ -7,13 +7,13 @@ This is a guide on what to do when you run into issues while using LoopBack.
 ##1. Determine the issue type
 
 We categorize issues into three types:
-- [Question](#question)
+- [Questions](#questions)
 - [Feature/enhancement request](#featureenhancement-request)
 - [Bug report](#bug-report)
 
-###Question
+###Questions
 
-For the quickest response, ask questions in one of these forums instead of opening an issue:
+For the quickest response, ask questions in one of these forums instead of opening an issue (we usually close questions issues right away):
 
 - [Google Groups](https://groups.google.com/forum/#!forum/loopbackjs)
 - [StackOverflow](http://stackoverflow.com/questions/tagged/loopbackjs)
