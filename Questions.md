@@ -1,5 +1,5 @@
 ###DO NOT post questions to GitHub issues
-**Questions posted to GitHub issues will be closed immediately as we only accept feature requests and bug reports there. DO NOT post questions to GitHub issues**
+Questions posted to GitHub issues will be closed immediately as we only accept feature requests and bug reports there.
 
 Please ask questions on:
 
