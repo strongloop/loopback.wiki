@@ -6,6 +6,6 @@ Questions posted to GitHub issues will be closed immediately as we only accept f
 
 Please ask questions on:
 
-- Google Groups
+- [Google Groups](https://groups.google.com/forum/#!forum/loopbackjs)
 - StackOverflow
 - Gitter (supported, but we prefer posting to Google Groups so others may benefit from the discussions)
