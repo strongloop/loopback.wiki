@@ -8,4 +8,4 @@ Questions posted to GitHub issues will be closed immediately as we only accept f
 - [StackOverflow](http://stackoverflow.com/questions/tagged/loopbackjs+or+strongloop?sort=newest&pageSize=50)
 - [Gitter](https://gitter.im/strongloop/loopback) (supported, but we prefer posting to Google Groups so others may benefit from the discussions)
 
-**These are the only channels we officially support.  Other channels (such as IRC) are NOT supported.**
+>These are the only channels we officially support.  Other channels (such as IRC) are NOT supported.
