@@ -7,7 +7,7 @@ This is a guide on what to do when you run into issues while using LoopBack.
 ##1. Determine the issue type
 
 We categorize issues into three types:
-- [Questions]([[questions]])
+- [Questions][[questions]]
 - [Feature/enhancement request](#featureenhancement-request)
 - [Bug report](#bug-report)
 
