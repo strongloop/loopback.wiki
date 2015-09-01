@@ -2,7 +2,7 @@
 
 Questions posted to GitHub issues will be closed **IMMEDIATELY** as we only accept feature requests and bug reports there.
 
-####Please ask questions on
+####Please feel free to ask on
 
 - [Google Groups](https://groups.google.com/forum/#!forum/loopbackjs)
 - [StackOverflow](http://stackoverflow.com/questions/tagged/loopbackjs+or+strongloop?sort=newest&pageSize=50)
