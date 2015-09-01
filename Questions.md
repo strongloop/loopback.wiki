@@ -1,6 +1,6 @@
 ####DO NOT post questions using GitHub issues
 
-Questions posted to GitHub issues will be closed immediately as we only accept feature requests and bug reports there.
+Questions posted to GitHub issues will be closed **IMMEDIATELY** as we only accept feature requests and bug reports there.
 
 ####Please ask questions on
 
