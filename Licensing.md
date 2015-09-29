@@ -1,3 +1,3 @@
-- Example projects use [MIT](https://opensource.org/licenses/MIT)
+- Public example projects use [MIT](https://opensource.org/licenses/MIT)
   - Include a LICENSE file with MIT license content at the top-level directory (ie. ./LICENSE)
   - Set the license property to `MIT` in `package.json` (ie. `{...,"license": "MIT"...}`
