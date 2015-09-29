@@ -1,3 +1,3 @@
-- Example repos are [MIT licensed](https://opensource.org/licenses/MIT)
-  - A file named LICENSE (with MIT license contents) must be included in each project
-  - The license property must be set to MIT (ie. `{...,"license": "MIT",...}` in `package.json`
+- All examples use [MIT](https://opensource.org/licenses/MIT)
+  - Include a LICENSE file with MIT license content at the top-level directory (ie. ./LICENSE)
+  - Set the license property to `MIT` in `package.json` (ie. `{...,"license": "MIT"...}`
