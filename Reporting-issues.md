@@ -11,7 +11,7 @@ We categorize issues into three types:
 - [Feature/enhancement request](#featureenhancement-request)
 - [Bug report](#bug-report)
 
-###Feature/enhancement request
+### Feature requests
 
 Open a new GitHub issue at https://github.com/strongloop/loopback/issues.
 
