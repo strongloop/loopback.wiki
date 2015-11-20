@@ -21,7 +21,7 @@ For feature/enhancement requests related to specific LoopBack dependencies (for 
 
 To report a bug:
 
- If it is a security issue, please see [Security]
+> If it is a security issue, please see [[Security]]
 
 1. Fork [loopback-sandbox](https://github.com/strongloop/loopback-sandbox).
 2. Add the code required to reproduce your issue in the forked repository.
