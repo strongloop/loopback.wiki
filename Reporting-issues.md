@@ -1,3 +1,5 @@
+>DO NOT post questions or report security vulnerabilities using GitHub issues, see [[Security issues]]
+
 This is a guide on what to do when you run into issues while using LoopBack.
 
 1. [Determine the issue type](#1-determine-the-issue-type)
