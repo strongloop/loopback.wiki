@@ -6,6 +6,7 @@ This wiki contains basic guidelines for specific project-level topics. For usage
 - [[Contributing code]]
 - [[Contributing documentation]]
 - [Feature requests](https://github.com/strongloop/loopback/wiki/Reporting-issues#feature-request)
+- [[Getting help]]
 - [[Questions]]
 - [[Reporting issues]]
 - [[Security issues]]
