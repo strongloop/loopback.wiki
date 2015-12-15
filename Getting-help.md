@@ -1,2 +1,2 @@
-- [Documentation](docs.strongloop.com)
+- [Documentation](http://docs.strongloop.com)
 - [[Questions]]
