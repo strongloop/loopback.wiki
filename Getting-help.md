@@ -1,2 +1,5 @@
+- [API Documentation](http://apidocs.strongloop.com)
 - [Documentation](http://docs.strongloop.com)
+- [Gitter](https://gitter.im/strongloop/loopback)
+- [Google groups](https://groups.google.com/forum/#!forum/loopbackjs)
 - [[Questions]]
