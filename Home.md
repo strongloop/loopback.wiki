@@ -8,4 +8,4 @@ This wiki contains basic guidelines for specific project-level topics. For usage
 - [Feature requests](https://github.com/strongloop/loopback/wiki/Reporting-issues#feature-request)
 - [[Questions]]
 - [[Reporting issues]]
-- [[Security]]
+- [[Security issues]]
