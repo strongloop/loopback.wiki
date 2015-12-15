@@ -2,6 +2,6 @@
 
 Please send an email to callback@strongloop.com with the following info:
 
-- The security vulnerability
-- Steps to reproduce it. 
-- Possible solutions. 
+- The vulnerability
+- Steps to reproduce it
+- Possible solutions
