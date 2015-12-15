@@ -1,1 +1,1 @@
-[[Home]] | [[Contributing code]] | [[Contributing documentation]] | [[Getting help]] | [[Reporting issues]]
+[[Home]] | [[Contributing code]] | [[Contributing documentation]] | [[Getting help]] | [[Reporting issues]] | [[Security issues]]
