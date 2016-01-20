@@ -8,7 +8,7 @@ pragmatically refactor this project based on separation of concerns (SoC).
 
 We begin by starting from the "developer experience" angle because for the next
 iteration of Juggler to be successful, it must be "good enough" out-of-box and
-provide extension points for end-users to build in their own capabilities.
+provide extension points for end-users to build in their own capabilities when it isn't.
 
 #### Lifecycle
 
