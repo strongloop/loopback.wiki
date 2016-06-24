@@ -31,6 +31,14 @@ If you are looking to contribute, but aren't sure where to start, review open pu
 
 Also, please read the source code before contributing. If something is confusing, poorly documented, poorly commented, or could otherwise be improved: open a GitHub issue and link to the file and line of code with a useful description of what you would like to see or think is missing.
 
+#### Recommended Node.js version for code contributions
+
+Code contributions should only be using features and language constructs available in v0.10.
+
+> Check your Node.js version via `node -v` in your terminal
+
+At this time, we are still supporting Node.js v0.10 and do not transpile. We would like to change this in the near future (ie. drop support for versions older than 4/6 or transpile), but extra caution is required as this update would affect a large number of users. Thanks for your patience.
+
 ## Reporting an issue
 
 Follow this basic process:
