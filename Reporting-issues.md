@@ -1,4 +1,9 @@
->DO NOT post questions or report security vulnerabilities using GitHub issues, see [[Security-related issues]].
+> DO NOT post questions or report security vulnerabilities using GitHub issues. Please send an email to
+> callback@strongloop.com with the following information instead:
+>
+> - A description of the vulnerability
+> - The steps to reproduce the issue
+> - Possible solutions
 
 This is a guide on what to do when you run into issues while using LoopBack.
 
