@@ -7,7 +7,7 @@ Thank you for your interest in contributing to LoopBack!
  - [Signing patches](#signing-patches)
  - [Contributor License Agreement](#contributor-license-agreement)
 
-## How to contribute
+#### How to contribute
 
 You can contribute in a number of ways:
 
@@ -25,13 +25,13 @@ You can contribute in a number of ways:
   * [Submit a pull request](#submitting-a-pull-request) through Github.
   * Run tests; see [Running tests](#running-tests).
 
-### Where to start
+##### Where to start
 
 If you are looking to contribute, but aren't sure where to start, review open pull requests for the module.  For example: [LoopBack open pull requests](https://github.com/strongloop/loopback/pulls). 
 
 Also, please read the source code before contributing. If something is confusing, poorly documented, poorly commented, or could otherwise be improved: open a GitHub issue and link to the file and line of code with a useful description of what you would like to see or think is missing.
 
-#### Recommended Node.js version for code contributions
+##### Recommended Node.js version for code contributions
 
 Code contributions should only be using features and language constructs available in v0.10.
 
@@ -39,7 +39,7 @@ Code contributions should only be using features and language constructs availab
 
 At this time, we are still supporting Node.js v0.10 and do not transpile. We would like to change this in the near future (ie. drop support for versions older than 4/6 or transpile), but extra caution is required as this update would affect a large number of users. Thanks for your patience.
 
-## Reporting an issue
+#### Reporting an issue
 
 Follow this basic process:
 
@@ -49,7 +49,7 @@ Follow this basic process:
 
 For more information, see [Reporting issues](/Reporting-issues).
 
-## Submitting a pull request
+#### Submitting a pull request
 
 Follow the [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html).
 
@@ -73,7 +73,7 @@ Follow the [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html).
  1. Request a code review. Add a specific committer to speed up this process. (for example, `@ritch`, `@raymondfeng`).
  1. Make any requested changes and push to your fork. Make sure your changes are still based on the latest code (use `git rebase upstream/master`).
 
-## Running tests
+#### Running tests
 
 All LoopBack projects follow the same convention for running tests. To run a projects test suite, change to the project's directory and run:
 
@@ -83,7 +83,7 @@ npm test
 
 If a test is failing, you should open an issue on the appropriate repositories GitHub issues page.
 
-## Signing patches 
+#### Signing patches 
 
 Like many open source projects, we need you to agree to a contributor license agreement 
 before we can merge in your changes.
