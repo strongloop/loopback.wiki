@@ -1,1 +1,1 @@
-[LoopBack](http://loopback.io) | [Official documentation](
+[Official website](http://loopback.io) | [Official documentation](http://docs.strongloop.com/display/LB/LoopBack)
