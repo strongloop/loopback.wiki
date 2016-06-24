@@ -1,1 +1,1 @@
-[LoopBack website](http://loopback.io) | [LoopBack documentation](http://docs.strongloop.com/display/LB/LoopBack) | [StrongLoop API documentation](https://apidocs.strongloop.com/)
+[Website](http://loopback.io) | [Documentation](http://docs.strongloop.com/display/LB/LoopBack) | [StrongLoop API documentation](https://apidocs.strongloop.com/)
