@@ -1,4 +1,4 @@
-> DO NOT post questions or report security vulnerabilities using GitHub issues. Please send an email to
+> *DO NOT* post questions or report security vulnerabilities using GitHub issues. Please send an email to
 > callback@strongloop.com with the following:
 >
 > - A description of the vulnerability
