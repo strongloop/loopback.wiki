@@ -1,1 +1,1 @@
-LoopBack
+[LoopBack](http://loopback.io) | [Official documentation](
