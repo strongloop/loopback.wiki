@@ -1,4 +1,4 @@
->DO NOT post questions or report security vulnerabilities using GitHub issues, see [[Security issues]].
+>DO NOT post questions or report security vulnerabilities using GitHub issues, see [[Security-related issues]].
 
 This is a guide on what to do when you run into issues while using LoopBack.
 
