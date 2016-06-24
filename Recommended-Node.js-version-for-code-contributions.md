@@ -1,6 +1,4 @@
-#### tldr
-
-- Code contributions (PRs) should only be using features and language constructs available in v0.10 (check your Node.js version via `node -v` in your terminal)
+Code contributions (PRs) should only be using features and language constructs available in v0.10 (check your Node.js version via `node -v` in your terminal)
 
 #### Reasoning
 
