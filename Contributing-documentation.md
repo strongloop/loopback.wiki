@@ -1,1 +1,4 @@
-See the official guides for contributing to LoopBack at http://docs.strongloop.com/display/public/LB/Contributing+to+LoopBack+documentation and https://github.com/strongloop/loopback-contributor-docs
+See the official guides for contributing to LoopBack at:
+
+- https://github.com/strongloop/loopback-contributor-docs
+- http://docs.strongloop.com/display/public/LB/Contributing+to+LoopBack+documentation
