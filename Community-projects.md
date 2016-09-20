@@ -1,6 +1,6 @@
 # Overview
 
-This is a page to introduce community projects that can inspire loopback design.
+This is a page to introduce interesting community projects.
 
 # Links
 
