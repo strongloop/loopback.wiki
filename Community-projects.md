@@ -1,7 +1,1 @@
-# Overview
-
-This is a page to introduce interesting community projects.
-
-# Links
-
-TBD
+## Please see http://loopback.io/doc/community/index.html
