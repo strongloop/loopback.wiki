@@ -1,1 +1,1 @@
-## Please see http://loopback.io/doc/en/contrib/doc-contrib.html
+**Please see http://loopback.io/doc/en/contrib/doc-contrib.html**
