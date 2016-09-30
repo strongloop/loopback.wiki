@@ -1,1 +1,1 @@
-**Please see [Reporting questions](http://loopback.io/doc/en/contrib/Reporting-issues.html).**
+**Please see [Reporting issues](http://loopback.io/doc/en/contrib/Reporting-issues.html).**
