@@ -1,1 +1,1 @@
-This information has been moved to the LoopBack documentation site: [Contributing code](http://loopback.io/doc/en/contrib/code-contrib.html).
+**This information has been moved to the LoopBack documentation site: [Contributing code](http://loopback.io/doc/en/contrib/code-contrib.html).**
