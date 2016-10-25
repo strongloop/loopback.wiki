@@ -1,1 +1,1 @@
-See http://loopback.io/doc/community/index.html.
+See http://loopback.io/doc/en/community/.
