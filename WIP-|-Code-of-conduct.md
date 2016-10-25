@@ -1,1 +1,1 @@
-See https://github.com/nodejs/node/blob/master/CODE_OF_CONDUCT.md
+See https://github.com/nodejs/node/blob/master/CODE_OF_CONDUCT.md.
