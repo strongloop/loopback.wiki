@@ -2,4 +2,4 @@ Welcome to [LoopBack](http://loopback.io), an open source [Node.js](http://nodej
 
 The information in this wiki has been moved to the [LoopBack documentation site](http://loopback.io/doc/en/contrib/index.html).
 
-- Examples | https://loopback.io/doc/en/lb2/Tutorials-and-examples.html
+- [Examples](https://loopback.io/doc/en/lb2/Tutorials-and-examples.html)
