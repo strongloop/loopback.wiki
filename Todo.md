@@ -12,5 +12,5 @@
 - [ ] Confirm feature files with everyone (ie. Raymond/stakeholders)
 
 #170125
-- [x] Landed bootstrapping feature + tests
-- [x] Fix build speed via --fast flag for ts-node
+- [x] Landed bootstrapping feature + tests -- Pair Ritch/Simon
+- [x] Fix build speed via --fast flag for ts-node Pair Ritch/Simon
