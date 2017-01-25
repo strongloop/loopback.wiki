@@ -1,0 +1,16 @@
+# Todo
+- [ ] Implement the feature files
+
+#170126
+- [ ] Clean up test sugar APIs (given, when, then) -- Simon
+- [ ] Fix importing via `baseUrl` in `tsconfig.json` -- Simon
+- [ ] Write features files -- Ritch
+- containers
+- repositories
+- controllers
+- models
+- [ ] Confirm feature files with everyone (ie. Raymond/stakeholders)
+
+#170125
+- [x] Landed bootstrapping feature + tests
+- [x] Fix build speed via --fast flag for ts-node
